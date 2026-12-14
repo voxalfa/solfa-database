@@ -1,11 +1,10 @@
 [#] title="Ry Tanindrazanay Malala ô!"
+[#] language="mg"
 [#] author="Norbert Raharisoa"
 [#] composer="Pasteur Rahajason"
 [#] description="The national anthem of Madagascar"
-[#] verses={1}
+[#] verses={3}
 [#] release={1958}
-[#] language="mg"
-[#] tags={"anthem","madagascar"}
 
 [$] key={Bb} | time={4,4} | tempo={110} | voices={S,A,T,B}
 
@@ -16,7 +15,7 @@
 [T] :s-1                ||
 [B] :s-1                ||
 
-[1] Ry                  @@
+[*] Ry                  @@
 
 --
 
@@ -25,16 +24,27 @@
 [T] |s-1                :`s-1         .,s-1`!s-1          .,s-1 :s-1          .,s-1 ||
 [B] |d-1                :`d-1         .,d-1`!d-1          .,d-1 :d-1          .,d-1 ||
 
-[1] Ta_                 nin@2_              dra_           za_  nay            Ma_  @@
+[*] Ta_                 nin@2_              dra_           za_  nay            Ma_  @@
 
 --
 
-[S] |m                  :-        .r        !d                  :s-1                ||
-[A] |s-1                :-        .f-1      !m-1                :m-1                ||
-[T] |s-1                :-        .s-1      !s-1                :d                  ||
-[B] |d-1                :-        .d-1      !d-1                :s-1                ||
+[S] |m                  :-        .r        !d                  ||
+[A] |s-1                :-        .f-1      !m-1                ||
+[T] |s-1                :-        .s-1      !s-1                ||
+[B] |d-1                :-        .d-1      !d-1                ||
 
-[1] la@2_                         la        ô!\                 Ry                  @@
+[*] la@2_                         la        ô!\                 @@
+
+--
+
+[S] :s-1                ||
+[A] :m-1                ||
+[T] :d                  ||
+[B] :s-1                ||
+
+[1] Ry                  @@
+[2] I_                  @@
+[3] I_                  @@
 
 --
 
@@ -44,25 +54,37 @@
 [B] |f-1          .,m-1 :`r-1         .,r-1`!s-1      .s-1      :s-1          .,s-1 ||
 
 [1] Ma_                 da@2_               gasi_               ka_            ra   @@
+[2] ri_                 nay            mba  hano_               mpo_         (na a)_@@
+[3] ri_                 nay            mba  hita_               hia_         (na a)_@@
 
 --
 
-[S] |d                  :-                  !-                  :s-1                ||
-[A] |m-1                :-                  !-                  :s-1                ||
+[S] |d                  :-                  !-                  ||
+[A] |m-1                :-                  !-                  ||
+[T] |d                  :-                  !-                  ||
+[B] |d                  :-                  !-                  ||
 
-[1] soa@3\                                                      Ny                  @@
+[1] soa@3\                                                      @@
+[2] nao@3\                                                      @@
+[3] nao@3\                                                      @@
+
+--
+
+[S] :s-1                ||
+[A] :s-1                ||
+
+[1] Ny                  @@
+[2] Ny                  @@
+[3] Ka                  @@
 
 ++
 
-[T] |d                  :-                  !-                  :                   ||
+[T] :                   ||
+[B] :                   ||
 
-[1] soa@3\                                                      ~                   @@
-
-++
-
-[B] |d                  :-                  !-                  :                   ||
-
-[1] soa@3\                                                      ~                   @@
+[1] ~                   @@
+[2] ~                   @@
+[3] ~                   @@
 
 --
 
@@ -70,37 +92,51 @@
 [A] |d                  :d            .,d   !d            .,t-1 :d            .,f   ||
 
 [1] fi_                 tia_           va_  nay            A_   nao            tsy  @@
+[2] te_                 na             sy   fo             fa_  na_            hy   @@
+[3] i_                  lay            na_  ha_          (ry i)_zao            ton_ @@
 
 ++
 
 [T] |d                  :-                  !d                  :-                  ||
 
 [1] Ny@2                                    fi@2_                                   @@
+[2] Ny@2                                    te@2_                                   @@
+[3] Ka@2                                    I@2_                                    @@
 
 ++
 
 [B] |d                  :t-1                !l-1                :s-1          .,f-1 ||
 
 [1] Ny                  fi_                 ti_                 a_             va_  @@
+[2] Ny                  te@2_                                   na             sy   @@
+[3] Ka                  I@2_                                    lay            Na_  @@
 
 --
 
-[S] |`s                 :-        .f`       !m            .,s   ||
-[A] |`m                 :-        .r`       !d            .,s   ||
+[$] bridge={F:2.75}
+
+[S] |`s                 :-        .f`       !m            .,d+1 ||
+[A] |`m                 :-        .r`       !d            .,d   ||
 
 [1] mia@3_                                  la,\           Fa   @@
+[2] ana@2_                        na_       nay,\          'Zay @@
+[3] to@2_                         (lo i)_   zao\           No   @@
 
 ++
 
 [T] |d                  :-                  !d                  ||
 
 [1] tia@2_                                  va_                 @@
+[2] na@2                                    sy                  @@
+[3] lay@2                                   Na_                 @@
 
 ++
 
 [B] |m-1                :r-1                !d-1                ||
 
 [1] nay                 A_                  nao                 @@
+[2] fo                  fa                  na_                 @@
+[3] ha                  (ry i)_             zao                 @@
 
 --
 
@@ -110,18 +146,24 @@
 [A] :d            .,d   ||
 
 [1] ho             A_   @@
+[2] sa_            ro_  @@
+[3] fo_            to_  @@
 
 ++
 
 [T] :ri                 ||
 
 [1] nay                 @@
+[2] fo                  @@
+[3] ha_                 @@
 
 ++
 
 [B] :fi                 ||
 
 [1] tsy                 @@
+[2] (hy a)_             @@
+[3] ton_                @@
 
 --
 
@@ -129,18 +171,24 @@
 [A] |d                  :d            .,d   !t-1          .,t-1 :t-1          .,t-1 ||
 
 [1] nao                 ho             a_   nao            do_  ria            to_  @@
+[2] bi_                 dy             sy   me_            ndri_ka             to_  @@
+[3] tra                 ijo_           ro_  an'            ny   sa_            ta_  @@
 
 ++
 
 [T] |m                  :m                  !r                  :`s           .,f`  ||
 
 [1] A_                  nao                 tsy                 mia@2_              @@
+[2] fa_                 na_                 (hy a)_             na_            nao  @@
+[3] (ry i)_             zao                 ton_                to_          (lo i)_@@
 
 ++
 
 [B] |s-1                :-                  !s-1                :-                  ||
 
 [1] mi@2_                                   a@2_                                    @@
+[2] na@2_                                   na@2_                                   @@
+[3] to@2_                                   (lo i)@2_                               @@
 
 --
 
@@ -148,18 +196,24 @@
 [A] |d                  :-                  !-                  ||
 
 [1] koa@3\                                                      @@
+[2] koa@3\                                                      @@
+[3] nao@3\                                                      @@
 
 ++
 
 [T] |m                  :-                  !-                  ||
 
 [1] la@3\                                                       @@
+[2] nay@3\                                                      @@
+[3] zao@3\                                                      @@
 
 ++
 
 [B] |d-1                :-                  !-                  ||
 
 [1] la@3\                                                       @@
+[2] nay@3\                                                      @@
+[3] zao@3\                                                      @@
 
 --
 
@@ -168,147 +222,147 @@
 [S] :s-1                ||
 [A] :s-1                ||
 
-[1] Ta_                 @@
+[*] Ta_                 @@
 
 ++
 
 [T] :                   ||
 [B] :                   ||
 
-[1] ~                   @@
+[*] ~                   @@
 
 --
 
 [S] |r                  :-        .r        !r            .,di  :r            .,m   ||
 [A] |f-1                :-        .f-1      !f-1          .,m-1 :f-1          .,s-1 ||
 
-[1] hi@2_                         o_        nao            Ry   Za_            na_  @@
+[*] hi@2_                         o_        nao            Ry   Za_            na_  @@
 
 ++
 
 [T] |t-1                :-                  !-                  :r                  ||
 
-[1] Za@3_                                                       na_                 @@
+[*] Za@3_                                                       na_                 @@
 
 ++
 
 [B] |s-1                :-                  !-                  :`s   ,l    ,t`     ||
 
-[1] Za@3_                                                       na@3_               @@
+[*] Za@3_                                                       na@3_               @@
 
 --
 
 [S] |d                  :-                  !s-1                :s-1                ||
 [A] |m-1                :-                  !m-1                :s-1                ||
 
-[1] ha@2_                                   ry\                 'Ty                 @@
+[*] ha@2_                                   ry\                 'Ty                 @@
 
 ++
 
 [T] |d                  :-                  !d                  :                   ||
 
-[1] ha@2_                                   ry@2\                                   @@
+[*] ha@2_                                   ry@2\                                   @@
 
 ++
 
 [B] |d                  :-                  !d                  :                   ||
 
-[1] ha@2_                                   ry@2\                                   @@
+[*] ha@2_                                   ry@2\                                   @@
 
 --
 
 [S] |f                  :-        .f        !f            .,m   :f            .,s   ||
 [A] |r                  :-        .r        !r            .,di  :r            .,m   ||
 
-[1] no@2_                         sin-_     dra_           za_  nay            i_   @@
+[*] no@2_                         sin-_     dra_           za_  nay            i_   @@
 
 ++
 
 [T] |t-1                :-                  !d                  :r                  ||
 
-[1] 'Ty@2                                   no_                 si_                 @@
+[*] 'Ty@2                                   no_                 si_                 @@
 
 ++
 
 [B] |s-1                :-                  !l-1                :t-1                ||
 
-[1] 'Ty@2                                   no_                 sin-_               @@
+[*] 'Ty@2                                   no_                 sin-_               @@
 
 --
 
 [S] |m                  :-                  !-                  :d                  ||
 [A] |d                  :-                  !-                  :d                  ||
 
-[1] ty@3\                                                       Hi_                 @@
+[*] ty@3\                                                       Hi_                 @@
 
 ++
 
 [T] |d                  :-                  !-                  :                   ||
 
-[1] nay@3\                                                      ~                   @@
+[*] nay@3\                                                      ~                   @@
 
 ++
 
 [B] |d                  :t-1                !l                  :s                  ||
 
-[1] dra_                za_                 nay\                Hi_                 @@
+[*] dra_                za_                 nay\                Hi_                 @@
 
 --
 
 [S] |l                  :-        .s        !f            .,r   :m            .,f   ||
 [A] |d                  :di                 !r            .,r   :d            .,d   ||
 
-[1] a_                  da_                 na             sy   ho             fi_  @@
+[*] a_                  da_                 na             sy   ho             fi_  @@
 
 ++
 
 [T] |l                  :-                  !-                  :l-1          .,l-1 ||
 
-[1] He@3                                                        sam_           ba_  @@
+[*] He@3                                                        sam_           ba_  @@
 
 ++
 
 [B] |f-1                :m-1                !r-1          .,f-1 :m-1          .,r-1 ||
 
-[1] a_                  da_                 na             sy   ho             fi_  @@
+[*] a_                  da_                 na             sy   ho             fi_  @@
 
 --
 
 [S] |s                  :-        .f        !m                  :m                  ||
 [A] |d                  :t-1                !d                  :ta-1               ||
 
-[1] na_                 ri_                 tra\                He                  @@
+[*] na_                 ri_                 tra\                He                  @@
 
 ++
 
 [T] |`s-1               :-                  !s`                 :di                 ||
 
-[1] tra@3                                                       to_                 @@
+[*] tra@3                                                       to_                 @@
 
 ++
 
 [B] |m-1                :r-1                !d-1                :s-1                ||
 
-[1] na_                 ri_                 tra\                He                  @@
+[*] na_                 ri_                 tra\                He                  @@
 
 --
 
 [S] |r            .,di  :r            .,m   !f                  :l-1          .,t-1 ||
 [A] |l-1          .,l-1 :s-1          .,s-1 !f-1                :f-1          .,f-1 ||
 
-[1] sam_           ba_  tra            to_  koa                 i_             za_  @@
+[*] sam_           ba_  tra            to_  koa                 i_             za_  @@
 
 ++
 
 [T] |`s                 :-        .di       !r`                 :r            .,r   ||
 
-[1] koa@4                                                       i_             za_  @@
+[*] koa@4                                                       i_             za_  @@
 
 ++
 
 [B] |f-1                :m-1                !r-1                :s-1                ||
 
-[1] sam_                ba_                 (tra i)_            za_                 @@
+[*] sam_                ba_                 (tra i)_            za_                 @@
 
 --
 
@@ -319,15 +373,15 @@
 [T] |d                  :-                  !-                  :ta                 ||
 [B] |d-1                :-                  !-                  :                   ||
 
-[1] hay@4                                                                           
+[*] hay@4                                                                           
 
 --
 
-[$] ending={2} | label="Fin"
+[$] ending={2}
 
 [S] |d                  :-                  !-                  :-                  ||
 [A] |d                  :-                  !-                  :-                  ||
 [T] |d                  :-                  !-                  :-                  ||
 [B] |d                  :-                  !-                  :-                  ||
 
-[1] hay@4
+[*] hay@4

@@ -1,0 +1,81 @@
+[#] title="FITIAVANA RANO VELONA"
+[#] language="mg"
+[#] author={"J. N. L. Schrorring (1825-1900)","Nad. S. E. Jorgensen (1846-1937)"}
+[#] composer="H. S. Thompson (1840)"
+[#] description="FFPM 530"
+[#] verses={1}
+[#] meter={PM}
+
+[$] key={Bb} | time={4,4} | tempo={110} | voices={S,A,T,B}
+
+---
+
+[S] :m-1 .f-1 |s-1      :m        !m        :r   .d   ||
+[A] :d-1 .d-1 |d-1      :s-1      !s-1      :f-1 .m-1 ||
+[T] :s-1 .s-1 |s-1      :d        !d        :t-1 .d   ||
+[B] :d-1 .r-1 |m-1      :d-1      !d        :s-1 .l-1 ||
+
+[1] Fi_  ti_  a_        va_       na        ra_  no   @@
+
+--
+
+[S] |l-1      :d        !d        :t-1 .l-1 ||
+[A] |f-1      :f-1      !s-1      :f-1 .f-1 ||
+[T] |d        :l-1      !d        :d   .d   ||
+[B] |f-1      :f-1      !m-1      :f-1 .f-1 ||
+
+[1] ve_       lo_       na,\      Lo_  ha_  @@
+
+--
+
+[S] |s-1      :d        !r        :m        ||
+[A] |r-1      :s-1      !s-1      :s-1      ||
+[T] |t-1      :d        !t-1      :d        ||
+[B] |f-1      :m-1      !r-1      :d-1      ||
+
+[1] ra_       no        la_       li_       @@
+
+--
+
+[S] |r        :-        !-        :m-1 .f-1 ||
+[A] |s-1      :-        !-        :d-1 .d-1 ||
+[T] |t-1      :-        !-        :s-1 .s-1 ||
+[B] |s-1      :-        !-        :d-1 .r-1 ||
+
+[1] na&scl@3\                     Ka_  mi_  @@
+
+--
+
+[S] |s-1      :m        !m        :r   .d   ||
+[A] |d-1      :s-1      !s-1      :f-1 .m-1 ||
+[T] |s-1      :d        !d        :t-1 .d   ||
+[B] |m-1      :d-1      !d        :s-1 .l-1 ||
+
+[1] a_        fi_       na        ao   a_   @@
+
+--
+
+[S] |l-1      :d        !d        :t-1 .l-1 ||
+[A] |f-1      :f-1      !s-1      :f-1 .f-1 ||
+[T] |d        :l-1      !d        :d   .d   ||
+[B] |f-1      :f-1      !m-1      :f-1 .f-1 ||
+
+[1] na_       ti_       ny\       Ny   fi_  @@
+
+--
+
+[S] |s-1      :m        !f        :t-1      ||
+[A] |r-1      :s-1      !l-1      :f-1      ||
+[T] |t-1      :d        !d        :r        ||
+[B] |f-1      :m-1      !r-1      :s-1      ||
+
+[1] ai_       nan-_     da_       ni_       @@
+
+--
+
+[S] |d        :-        !-        :-        ||
+[A] |m-1      :-        !-        :-        ||
+[T] |d        :-        !-        :-        ||
+[B] |d-1      :-        !-        :-        ||
+
+[1] tra!@4

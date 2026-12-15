@@ -8,6 +8,8 @@
 
 [$] key={Bb} | time={4,4} | tempo={110} | voices={S,A,T,B}
 
+;; @system layout="simplified"
+
 ---
 
 [S] :s-1                ||
@@ -15,7 +17,7 @@
 [T] :s-1                ||
 [B] :s-1                ||
 
-[*] Ry                  @@
+[0] Ry                  @@
 
 --
 
@@ -24,7 +26,7 @@
 [T] |s-1                :`s-1         .,s-1`!s-1          .,s-1 :s-1          .,s-1 ||
 [B] |d-1                :`d-1         .,d-1`!d-1          .,d-1 :d-1          .,d-1 ||
 
-[*] Ta_                 nin@2_              dra_           za_  nay            Ma_  @@
+[0] Ta_                 nin@2_              dra_           za_  nay            Ma_  @@
 
 --
 
@@ -33,7 +35,7 @@
 [T] |s-1                :-        .s-1      !s-1                ||
 [B] |d-1                :-        .d-1      !d-1                ||
 
-[*] la@2_                         la        ô!\                 @@
+[0] la@2_                         la        ô!\                 @@
 
 --
 

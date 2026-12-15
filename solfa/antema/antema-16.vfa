@@ -6,6 +6,8 @@
 
 [$] key={Ab} | time={4,4} | tempo={80} | voices={S,A,T,B}
 
+;; @system layout="simplified"
+
 ---
 
 [S] :         .s-1      ||
@@ -222,7 +224,7 @@
 [T] |                   :                   !                   :                   ||
 [B] |                   :                   !                   :                   ||
 
-[1] fi_                 ta_       hi_       a_        na        Ny        @@
+[1] ndray               fi_       ta_       hi_       a_        na        Ny        @@
 
 --
 

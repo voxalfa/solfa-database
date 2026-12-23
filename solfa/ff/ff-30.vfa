@@ -1,0 +1,253 @@
+[#] title="FO MITAMBATA"
+[#] language="mg"
+[#] author="RAKOTOARISOA Raymond"
+[#] description="FF 30"
+[#] tags={"ff","madagascar"}
+[#] verses={2}
+
+[$] key={F} | time={4,4} | tempo={70} | voices={S,A,T,B}
+
+---
+
+[S] |m        :-   .m   !m   .f   :s   .m   ||
+[A] |d        :-   .d   !d   .t-1 :d   .d   ||
+[T] |s        :-   .s   !s   .s   :s   .s   ||
+[B] |d        :-   .d   !d   .r   :m   .d   ||
+
+[1] Fo@2           mi_  tam_ ba_  tra  (ho i)_@@
+[2] To@2           zao  a_   ndro any  i_   @@
+
+--
+
+[S] |r        :-   .r   !r   .m   :f   .r   ||
+[A] |l-1      :-   .l-1 !l-1 .d   :d   .l-1 ||
+[T] |f        :-   .f   !f   .s   :l   .f   ||
+[B] |f-1      :-   .f-1 !f-1 .m-1 :f-1 .f-1 ||
+
+[1] ray@2          no   en_  tin'_eto  i_   @@
+[2] zao@2          lay  no_  fi_  no_(fy i)_@@
+
+--
+
+[S] |t-1      :-   .t-1 !t-1 .t-1 :d   .r   ||
+[A] |s-1      :-   .s-1 !s-1 .s-1 :s-1 .s-1 ||
+[T] |r        :-   .r   !r   .r   :m   .f   ||
+[B] |s-1      :-   .s-1 !s-1 .s-1 :l-1 .t-1 ||
+
+[1] zao@2          mi_  tro_ tro  ny   fi_  @@
+[2] zay@2          ni_  ai_  na_  nay  ta_  @@
+
+--
+
+[S] |m        :-        !-   .t-1 :d   .r   ||
+[A] |d        :-        !-   .s-1 :s-1 .s-1 ||
+[T] |s        :-        !-   .r   :m   .f   ||
+[B] |d        :-        !-   .s-1 :l-1 .t-1 ||
+
+[1] tia@3\                   Ho   ha_  ma_  @@
+[2] loha@3\                  Ka   i_   ndro @@
+
+--
+
+[S] |m        :-   .m   !m   .f   :s   .m   ||
+[A] |d        :-   .d   !d   .t-1 :ta-1.ta-1||
+[T] |s        :-   .s   !s   .s   :s   .s   ||
+[B] |d        :-   .d   !d   .r   :m   .d   ||
+
+[1] si@2_          nin'_A_  ndria_ma_  ni_  @@
+[2] fa@2           mi_  a_   ra_  be_  lo_  @@
+
+--
+
+[S] |r        :-   .r   !r   .m   :f   .r   ||
+[A] |l-1      :-   .l-1 !l-1 .d   :d   .l-1 ||
+[T] |f        :-   .f   !f   .s   :l   .f   ||
+[B] |f-1      :-   .f-1 !f-1 .m-1 :f-1 .f-1 ||
+
+[1] tra@2          hi_  to_  mbo  he_  ry   @@
+[2] na@2           mi_  a_   ra-_ tsa_ mba_ @@
+
+--
+
+[S] |t-1      :-   .t-1 !t-1 .t-1 :d   .r   ||
+[A] |s-1      :-   .s-1 !s-1 .s-1 :s-1 .s-1 ||
+[T] |r        :-   .r   !r   .r   :m   .f   ||
+[B] |s-1      :-   .s-1 !s-1 .s-1 :l-1 .t-1 ||
+
+[1] sy@2           ha_  me_  ro_  ve_  ro   @@
+[2] tra@2          a_   ni_  von'_ny   fi_  @@
+
+--
+
+[S] |d        :-        !-   .t-1 :d   .r   ||
+[A] |s-1      :-        !-   .s-1 :d   .r   ||
+[T] |s        :-        !r        :m   .f   ||
+[B] |d        :-        !-   .s-1 :l-1 .t-1 ||
+
+[1] koa@2\              Ka        hi_  fa_  @@
+[2] tia@2\              Lay       di_(na i)_@@
+
+--
+
+[S] |s        :-   .s   !fi  .s   :d+1 .m   ||
+[A] |d        :-   .d   !d   .d   :m   .d   ||
+[T] |m        :-   .m   !ri  .m   :s   .s   ||
+[B] |d        :-   .d   !d   .d   :d   .d   ||
+
+[1] nai@2_       (ky i)_re_  to   o_   lon-_@@
+[2] zay@2          nia_ ra_  ha_  nay  ni_  @@
+
+--
+
+[S] |s        :-        !r        :-        ||
+[A] |t-1      :-        !t-1      :-        ||
+[T] |s        :-        !s        :-        ||
+[B] |s-1      :-        !s-1      :-        ||
+
+[1] dro@2_              a@2                 @@
+[2] ko@2_               lo@2                @@
+
+--
+
+[S] |f        :-   .f   !f   .f   :d   .r   ||
+[A] |d        :-   .d   !d   .d   :d   .t-1 ||
+[T] |l        :-   .l   !l   .l   :l   .si  ||
+[B] |f-1      :-   .f-1 !f-1 .f-1 :f-1 .f-1 ||
+
+[1] fa@2           hiom_bo_  mpi_ ai_  na_  @@
+[2] noha@2_        ma_  fi_  si_  (na ho)_do_@@
+
+--
+
+[S] |m        :-        !-   .s   :s   .s   ||
+[A] |d        :-        !-   .t-1 :d   .r   ||
+[T] |s        :-        !-   .r   :m   .f   ||
+[B] |d        :-        !-   .s-1 :l-1 .t-1 ||
+
+[1] na@3\                    Na   i_   no_  @@
+[2] dria@3\                  Ho_  te_  hi_  @@
+
+--
+
+[S] |s        :-   .s   !fi  .s   :d+1 .s   ||
+[A] |d        :-   .d   !d   .d   :m   .d   ||
+[T] |m        :-   .m   !ri  .m   :s   .m   ||
+[B] |d        :-   .d   !d   .d   :d   .d   ||
+
+[1] na@2           mi_  se_  ho   eto  an-_ @@
+[2] ri@2_          zi_  na   ho   va_  o_   @@
+
+--
+
+[S] |t        :l        !-   .f   :m   .r   ||
+[A] |r        :d        !-   .d   :d   .l-1 ||
+[T] |s        :f        !-   .l   :s   .f   ||
+[B] |f-1      :f-1      !-   .r-1 :m-1 .f-1 ||
+
+[1] ta_       ny@2           dia  vo_  no_  @@
+[2] va_       o@2            Han_ dro_ bo   @@
+
+--
+
+[S] |d   .t-1 :d   .m   !r        :-   .d   ||
+[A] |s-1 .s-1 :s-1 .d   !t-1      :-   .s-1 ||
+[T] |m   .r   :m   .s   !f        :-   .m   ||
+[B] |s-1 .s-1 :s-1 .s-1 !s-1      :-   .s-1 ||
+
+[1] na   hi_  fa_  mpi_ tan@2_         ta_  @@
+[2] na   hi_  to_  mbo  ha@2_          si_  @@
+
+--
+
+[S] |d        :-        ||
+[A] |s-1      :-        ||
+[T] |m        :-        ||
+[B] |d        :-        ||
+
+[1] na@2\               @@
+[2] na@2\               @@
+
+--
+
+[$] mark={S:0.5}
+
+[S] !-   .d   :d   .d   ||
+[A] !-   .ta-1:ta-1.ta-1||
+[T] !-   .m   :m   .s   ||
+[B] !-   .d   :d   .d   ||
+
+[*] ~    Fi_  tia_ va_  @@
+
+--
+
+[S] |d        :-   .d   !d   .d   :d   .d   ||
+[A] |l-1      :-   .l-1 !l-1 .l-1 :l-1 .si-1||
+[T] |f        :-   .d   !r   .d   :ri  .d   ||
+[B] |f-1      :-   .f-1 !f-1 .f-1 :f-1 .f-1 ||
+
+[*] na@2           toy  ny   an'i_lay  Je_  @@
+
+--
+
+[S] |d        :-        !-   .d   :d   .d   ||
+[A] |s-1      :-        !-   .ta-1:ta-1.ta-1||
+[T] |m        :-        !-   .m   :m   .s   ||
+[B] |d        :-        !-   .d   :d   .d   ||
+
+[*] soa@3\                   Fi_  tia_ va_  @@
+
+--
+
+[S] |d        :-   .d   !d   .d   :d   .d   ||
+[A] |l-1      :-   .l-1 !l-1 .l-1 :l-1 .l-1 ||
+[T] |fi       :-   .fi  !fi  .fi  :fi  .fi  ||
+[B] |r        :-   .r   !r   .r   :r   .r   ||
+
+[*] na@2           ma_  no_  lo_  tra  ny   @@
+
+--
+
+[S] |m        :-        !r   .s   :s   .s   ||
+[A] |d        :-        !t-1 .t-1 :d   .r   ||
+[T] |s        :-        !f   .r   :m   .f   ||
+[B] |s-1      :-        !s-1 .s-1 :l-1 .t-1 ||
+
+[*] ai@2_               na\  Fi_  tia_ va_  @@
+
+--
+
+[S] |s        :-   .s   !fi  .s   :d+1 .s   ||
+[A] |d        :-   .d   !d   .d   :m   .d   ||
+[T] |m        :-   .m   !ri  .m   :s   .m   ||
+[B] |d        :-   .d   !d   .d   :d   .d   ||
+
+[*] na@2           ma_  ndre_sy   fa_  ho_  @@
+
+--
+
+[S] |t        :l        !-   .f   :m   .r   ||
+[A] |r        :d        !-   .d   :d   .l   ||
+[T] |s        :f        !-   .l   :s   .f   ||
+[B] |f-1      :f-1      !-   .r   :m   .f   ||
+
+[*] ta_       na@2\          Fi_  tia_ va_  @@
+
+--
+
+[S] |d   .t-1 :d   .m   !r        :-   .d   ||
+[A] |s-1 .s-1 :s-1 .d   !t-1      :-   .s-1 ||
+[T] |m   .r   :m   .s   !f        :-   .m   ||
+[B] |s-1 .s-1 :s-1 .s-1 !s-1      :-   .s-1 ||
+
+[*] na   (ho ma)_ndra_ki_zay@2         do_  @@
+
+--
+
+[$] jump={DS:0}
+
+[S] |d        :         !         :         ||
+[A] |s-1      :         !         :         ||
+[T] |m        :         !         :         ||
+[B] |d        :         !         :         ||
+
+[*] ria       ~         ~         ~
